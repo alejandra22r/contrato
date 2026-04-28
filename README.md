@@ -1,6 +1,6 @@
-# Generador de Contratos con IA
+# Generador de Contratos con IA - Enterprise Edition
 
-Aplicación web para generar automáticamente contratos de alquiler usando inteligencia artificial. Los usuarios completan un formulario con información del inquilino, propiedad y términos de alquiler, y el sistema genera un documento Word (.docx) personalizado.
+Aplicación web enterprise para generar automáticamente contratos de alquiler profesionales. Los usuarios completan un formulario completo con información del inquilino, arrendador, propiedad y términos de alquiler, y el sistema genera un documento Word (.docx) personalizado y formateado.
 
 ## Características
 
